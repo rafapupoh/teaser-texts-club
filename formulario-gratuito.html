@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Inscrição Gratuita — Teaser Club</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main style="max-width: 600px; margin: 0 auto; padding: 2rem;">
+    <h2 style="color:#FFD700;">Plano Gratuito — Início suave com Eris</h2>
+    <form action="https://formsubmit.co/seuemail@dominio.com" method="POST">
+      <label style="color:#FFD700;">Nome fictício ou apelido:</label><br>
+      <input type="text" name="nome" required><br><br>
+
+      <label style="color:#FFD700;">Email para contato:</label><br>
+      <input type="email" name="email" required><br><br>
+
+      <label style="color:#FFD700;">Horário preferido para conversar:</label><br>
+      <select name="horario" required>
+        <option value="">Selecione...</option>
+        <option value="manhã">Manhã</option>
+        <option value="tarde">Tarde</option>
+        <option value="noite">Noite</option>
+        <option value="madrugada">Madrugada</option>
+      </select><br><br>
+
+      <label style="color:#FFD700;">Estilo de conversa desejado:</label><br>
+      <select name="estilo" required>
+        <option value="">Selecione...</option>
+        <option value="reflexiva">Reflexiva</option>
+        <option value="provocante">Provocante</option>
+        <option value="terapêutica">Terapêutica</option>
+        <option value="lúdica">Lúdica</option>
+      </select><br><br>
+
+      <label style="color:#FFD700;">O que você espera de Eris?</label><br>
+      <textarea name="mensagem" rows="4" required></textarea><br><br>
+
+      <input type="hidden" name="plano" value="Gratuito">
+      <input type="hidden" name="_captcha" value="false">
+      <input type="hidden" name="_next" value="https://teasertexts.club/obrigado.html">
+
+      <button type="submit" class="btn">Enviar inscrição</button>
+    </form>
+  </main>
+</body>
+</html>

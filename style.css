@@ -1,0 +1,74 @@
+body {
+  background-color: #0d0d0d;
+  color: #f2f2f2;
+  font-family: 'Lora', serif;
+  margin: 0;
+  padding: 0;
+  background-image: url('assets/banner-cat.png');
+  background-size: cover;
+  background-position: center top;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}
+
+header {
+  text-align: center;
+  padding: 2rem;
+  background-color: rgba(0, 0, 0, 0.7);
+}
+
+h1, h2 {
+  color: #FFD700;
+  text-shadow: 0 0 10px #FFD700;
+}
+
+nav a {
+  margin: 0 1rem;
+  color: #FFD700;
+  text-decoration: none;
+  font-weight: bold;
+  text-shadow: 0 0 5px #FFD700;
+}
+
+main {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem;
+  text-align: center;
+}
+
+section {
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.btn {
+  display: inline-block;
+  background-color: #0d0d0d;
+  color: #FFD700;
+  border: 2px solid #FFD700;
+  padding: 0.8rem 1.2rem;
+  border-radius: 5px;
+  text-decoration: none;
+  font-weight: bold;
+  margin-top: 1rem;
+}
+.btn:hover {
+  background-color: #FFD700;
+  color: #0d0d0d;
+}
+
+@media (max-width: 600px) {
+  body {
+    font-size: 16px;
+  }
+
+  nav a {
+    display: block;
+    margin: 0.5rem 0;
+  }
+}
+
+

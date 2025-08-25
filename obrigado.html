@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Inscrição recebida — Teaser Club Select</title>
+  <link rel="stylesheet" href="style.css">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <script>
+    // Contagem regressiva para 1º de setembro de 2025, às 20h
+    const targetDate = new Date("2025-09-01T20:00:00-03:00").getTime();
+    const countdown = () => {
+      const now = new Date().getTime();
+      const distance = targetDate - now;
+      if (distance < 0) {
+        document.getElementById("contador").innerHTML = "A temporada começou.";
+        return;
+      }
+      const dias = Math.floor(distance / (1000 * 60 * 60 * 24));
+      const horas = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+      const minutos = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+      const segundos = Math.floor((distance % (1000 * 60)) / 1000);
+      document.getElementById("contador").innerHTML =
+        `${dias}d ${horas}h ${minutos}m ${segundos}s`;
+    };
+    setInterval(countdown, 1000);
+  </script>
+</head>
+<body>
+  <header>
+    <h1>Inscrição recebida</h1>
+    <p style="color:#FFD700; font-style: italic;">
+      “Recebi sua inscrição. Agora, o jogo começa.”
+    </p>
+  </header>
+
+  <main>
+    <section style="text-align: center; margin-top: 2rem;">
+      <h2 style="color:#FFD700;">Eris está preparando sua entrada</h2>
+      <p>Você será notificada por email ou Telegram quando a seleção for concluída.</p>
+      <p><strong style="color:#FFD700;">Início da temporada Select:</strong> 1º de setembro de 2025 às 20h</p>
+      <h3 id="contador" style="font-size: 2rem; color:#FFD700; margin-top: 1rem;"></h3>
+      <p style="margin-top: 2rem;">Enquanto espera, lembre-se:</p>
+      <blockquote style="border-left: 3px solid #FFD700; padding-left: 1rem; font-style: italic;">
+        “Não é sobre o que você quer. É sobre o que você está pronta para sentir.”
+        <br><strong style="color:#FFD700;">— Eris</strong>
+      </blockquote>
+      <a href="index.html" class="btn">Voltar à Home</a>
+    </section>
+  </main>
+</body>
+</html>

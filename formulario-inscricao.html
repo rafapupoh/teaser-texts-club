@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Inscrição — Teaser Club Select</title>
+  <link rel="stylesheet" href="style.css">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body>
+  <header>
+    <h1>Teaser Club Select</h1>
+    <p style="color:#FFD700; font-style: italic;">
+      “Enquanto todos mostram o corpo, você revela a mente. O Teaser Club Select não é para todos. É para quem está pronto.”
+    </p>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="planos.html">Planos</a>
+      <a href="sobre.html">Sobre</a>
+    </nav>
+  </header>
+
+  <main>
+    <section>
+      <h2 style="color:#FFD700;">Solicite sua inscrição</h2>
+      <p>Preencha os dados abaixo para solicitar acesso à temporada atual do Teaser Club Select.</p>
+
+      <form action="https://formsubmit.co/seuemail@dominio.com" method="POST" style="max-width: 500px; margin: 0 auto;">
+        <label for="nome" style="color:#FFD700;">Nome fictício ou apelido:</label><br>
+        <input type="text" id="nome" name="nome" required style="width: 100%; padding: 0.5rem; margin-bottom: 1rem;"><br>
+
+        <label for="email" style="color:#FFD700;">Email para contato:</label><br>
+        <input type="email" id="email" name="email" required style="width: 100%; padding: 0.5rem; margin-bottom: 1rem;"><br>
+
+        <label for="mensagem" style="color:#FFD700;">Por que você quer entrar no Teaser Club?</label><br>
+        <textarea id="mensagem" name="mensagem" rows="4" required style="width: 100%; padding: 0.5rem; margin-bottom: 1rem;"></textarea><br>
+
+        <!-- Campos ocultos para controle -->
+        <input type="hidden" name="_captcha" value="false">
+        <input type="hidden" name="_next" value="https://teaser-texts-club/obrigado.html">
+    <form action="https://formsubmit.co/seuemail@dominio.com" method="POST">
+  <!-- campos -->
+  <input type="hidden" name="plano" value="Gratuito">
+  <input type="hidden" name="_next" value="https://teasertexts.club/obrigado.html">
+</form>
+
+
+
+
+        <button type="submit" class="btn">Enviar inscrição</button>
+
+        <input type="hidden" name="plano" value="Gratuito">
+
+      </form>
+    </section>
+  </main>
+</body>
+</html>
